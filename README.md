@@ -1,5 +1,12 @@
 # 🇧🇷 IBGE Population Lakehouse on Databricks
 
+> 🟢 **Project Status: In Progress**
+>
+> This project is currently under development. I am actively working on **Phase 1: Architecture Design**, including the creation of the end-to-end solution diagram.
+>
+> The repository will be continuously updated as new phases are completed, including data ingestion, transformation, and analytics.
+
+
 > Building a modern Lakehouse pipeline using public Brazilian population data.
 
 ![Databricks](https://img.shields.io/badge/Platform-Databricks-red?style=for-the-badge\&logo=databricks)
